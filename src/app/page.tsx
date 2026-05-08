@@ -115,7 +115,6 @@ export default async function HomePage({ searchParams }: PageProps) {
   const ingest = getIngestState();
   const ingestPct = (ingest.cursor / 10000) * 100;
 
-  const live = scored.length;
   const customizedCount = scored.filter((s) => s.customized).length;
   const whaleCount = new Set(
     scored.filter((s) => s.isWhale).map((s) => s.owner.toLowerCase())

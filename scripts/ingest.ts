@@ -1,5 +1,4 @@
-import { eq } from 'drizzle-orm';
-import { db, schema, rawDb } from '../src/lib/db/client';
+import { rawDb } from '../src/lib/db/client';
 import { normiesApi, NormiesApiError } from '../src/lib/normies/client';
 import { parseAttributes } from '../src/lib/normies/types';
 import { pixelStringToBuffer } from '../src/lib/normies/pixels';
