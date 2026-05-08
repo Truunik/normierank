@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #050507;
+  --color-foreground: #f4f4f5;
+  --color-panel: #0c0c10;
+  --color-panel-2: #15151b;
+  --color-edge: #2a2a33;
+  --color-accent: #84cc16;
+  --color-accent-dim: #4d7c0f;
+  --color-warn: #f59e0b;
+  --color-bad: #ef4444;
+  --font-mono: var(--font-geist-mono);
+}
+
+html, body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+::selection { background: var(--color-accent); color: #000; }
